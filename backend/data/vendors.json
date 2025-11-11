@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "businessName": "Quick Cleaners",
+    "category": "Cleaning",
+    "rating": 4.5,
+    "location": "New York",
+    "status": "approved"
+  },
+  {
+    "id": 2,
+    "businessName": "Handy Helpers",
+    "category": "Repairs",
+    "rating": 4.8,
+    "location": "San Francisco",
+    "status": "approved"
+  },
+  {
+    "id": 3,
+    "businessName": "Garden Gurus",
+    "category": "Gardening",
+    "rating": 4.2,
+    "location": "New York",
+    "status": "pending"
+  }
+]

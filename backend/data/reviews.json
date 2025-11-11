@@ -1,0 +1,16 @@
+[
+  {
+    "id": 1,
+    "userId": 1,
+    "vendorId": 1,
+    "rating": 5,
+    "comment": "Great service! Very professional and thorough."
+  },
+  {
+    "id": 2,
+    "userId": 1,
+    "vendorId": 2,
+    "rating": 4,
+    "comment": "Good work, but a bit expensive."
+  }
+]

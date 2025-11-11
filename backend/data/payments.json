@@ -1,0 +1,14 @@
+[
+  {
+    "id": 1,
+    "bookingId": 1,
+    "razorpay_order_id": "order_mock_12345",
+    "status": "success"
+  },
+  {
+    "id": 2,
+    "bookingId": 2,
+    "razorpay_order_id": "order_mock_67890",
+    "status": "failed"
+  }
+]

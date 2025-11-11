@@ -1,0 +1,23 @@
+[
+  {
+    "id": 1,
+    "name": "John Doe",
+    "role": "customer",
+    "email": "john.doe@example.com",
+    "phone": "123-456-7890"
+  },
+  {
+    "id": 2,
+    "name": "Jane Smith",
+    "role": "vendor",
+    "email": "jane.smith@example.com",
+    "phone": "098-765-4321"
+  },
+  {
+    "id": 3,
+    "name": "Admin User",
+    "role": "admin",
+    "email": "admin@example.com",
+    "phone": "555-555-5555"
+  }
+]
